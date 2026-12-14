@@ -1,0 +1,30 @@
+==========================================
+WEB SERVER LOG ANALYSIS REPORT
+File Analyzed : /home/om_sai_venkat/linux-projects/log-analyzer/access.log
+Generated At  : 2026-12-14 15:56:01
+==========================================
+
+[1] TRAFFIC SUMMARY
+Total Requests      : 10
+Successful (200)    : 2
+Failed Logins (401) : 5
+Not Found (404)     : 1
+Server Errors (500) : 2
+
+[2] TOP REQUESTED URLS
+      5 /login
+      1 /index.html
+      1 /dashboard
+      1 /contact
+      1 /api/data
+      1 /about
+
+[3] POTENTIAL BRUTE-FORCE ATTACKERS (401 Errors)
+      4 10.0.0.55
+      1 192.168.1.15
+
+[4] CRITICAL SERVER ERRORS (500 Details)
+192.168.1.20 - - [14/Dec/2026:10:05:44 +0530] "GET /dashboard HTTP/1.1" 500 2048
+192.168.1.22 - - [14/Dec/2026:10:07:19 +0530] "GET /api/data HTTP/1.1" 500 2048
+
+==========================================
